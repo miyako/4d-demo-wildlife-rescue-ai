@@ -1,0 +1,271 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 600,
+	"windowMinHeight": 520,
+	"windowMaxWidth": 600,
+	"windowMaxHeight": 520,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "New intake",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"Paper": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 600,
+					"height": 500,
+					"fill": "#F3EFE6",
+					"stroke": "transparent",
+					"strokeWidth": 1
+				},
+				"Header": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 600,
+					"height": 92,
+					"fill": "#153A33",
+					"stroke": "transparent",
+					"strokeWidth": 1
+				},
+				"Eyebrow": {
+					"type": "text",
+					"left": 28,
+					"top": 16,
+					"width": 540,
+					"height": 18,
+					"text": "CARE DESK  /  INTAKE",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#D8C89C",
+					"fontWeight": "bold"
+				},
+				"IntakeTitle": {
+					"type": "text",
+					"left": 28,
+					"top": 38,
+					"width": 540,
+					"height": 36,
+					"text": "New intake",
+					"fontFamily": "Avenir Next",
+					"fontSize": 24,
+					"stroke": "#FEFEFE",
+					"fontWeight": "bold"
+				},
+				"IntakeIntro": {
+					"type": "text",
+					"left": 28,
+					"top": 108,
+					"width": 540,
+					"height": 36,
+					"text": "A short, non-clinical record. Capture what the next carer needs to know about daily care.",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#5E7169",
+					"fontWeight": "normal"
+				},
+				"NameLabel": {
+					"type": "text",
+					"left": 28,
+					"top": 154,
+					"width": 250,
+					"height": 18,
+					"text": "ANIMAL NAME",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"NameField": {
+					"type": "input",
+					"left": 28,
+					"top": 174,
+					"width": 540,
+					"height": 32,
+					"dataSource": "Form.name",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"stroke": "#173B34",
+					"fill": "#FEFDF9",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"paddingLeft": 10,
+					"paddingRight": 10,
+					"paddingTop": 6,
+					"paddingBottom": 6
+				},
+				"SpeciesLabel": {
+					"type": "text",
+					"left": 28,
+					"top": 214,
+					"width": 250,
+					"height": 18,
+					"text": "SPECIES",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"SpeciesField": {
+					"type": "input",
+					"left": 28,
+					"top": 234,
+					"width": 260,
+					"height": 32,
+					"dataSource": "Form.species",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"stroke": "#173B34",
+					"fill": "#FEFDF9",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"paddingLeft": 10,
+					"paddingRight": 10,
+					"paddingTop": 6,
+					"paddingBottom": 6
+				},
+				"SpeciesExample": {
+					"type": "text",
+					"left": 300,
+					"top": 238,
+					"width": 270,
+					"height": 24,
+					"text": "for example: Rabbit, Kestrel, Hedgehog",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#7A8781",
+					"fontWeight": "normal"
+				},
+				"LocationLabel": {
+					"type": "text",
+					"left": 28,
+					"top": 274,
+					"width": 250,
+					"height": 18,
+					"text": "FOUND LOCATION",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"LocationField": {
+					"type": "input",
+					"left": 28,
+					"top": 294,
+					"width": 540,
+					"height": 32,
+					"dataSource": "Form.foundLocation",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"stroke": "#173B34",
+					"fill": "#FEFDF9",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"paddingLeft": 10,
+					"paddingRight": 10,
+					"paddingTop": 6,
+					"paddingBottom": 6
+				},
+				"NoteLabel": {
+					"type": "text",
+					"left": 28,
+					"top": 334,
+					"width": 400,
+					"height": 18,
+					"text": "NON-MEDICAL CARE NOTE",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"NoteField": {
+					"type": "input",
+					"left": 28,
+					"top": 354,
+					"width": 540,
+					"height": 82,
+					"dataSource": "Form.conditionNote",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"stroke": "#173B34",
+					"fill": "#FEFDF9",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"paddingLeft": 10,
+					"paddingRight": 10,
+					"paddingTop": 6,
+					"paddingBottom": 6,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"NoteHelp": {
+					"type": "text",
+					"left": 28,
+					"top": 440,
+					"width": 540,
+					"height": 18,
+					"text": "Observations, handling and daily logistics only. Do not enter diagnosis, medication or dosage.",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#7A5B37",
+					"fontWeight": "normal"
+				},
+				"SaveIntake": {
+					"type": "button",
+					"left": 360,
+					"top": 460,
+					"width": 100,
+					"height": 30,
+					"text": "Save intake",
+					"method": "ObjectMethods/SaveIntake.4dm",
+					"events": [
+						"onClick"
+					],
+					"style": "flat",
+					"fill": "#2E6552",
+					"stroke": "#FEFEFE",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"fontWeight": "bold",
+					"textAlign": "center"
+				},
+				"CancelIntake": {
+					"type": "button",
+					"left": 472,
+					"top": 460,
+					"width": 100,
+					"height": 30,
+					"text": "Cancel",
+					"method": "ObjectMethods/CancelIntake.4dm",
+					"events": [
+						"onClick"
+					],
+					"style": "flat",
+					"fill": "#EFE8DB",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"fontWeight": "bold",
+					"textAlign": "center"
+				}
+			}
+		}
+	]
+}

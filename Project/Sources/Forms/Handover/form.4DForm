@@ -1,0 +1,655 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 960,
+	"windowMinHeight": 650,
+	"windowMaxWidth": 960,
+	"windowMaxHeight": 650,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "Shift handover",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"Paper": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 960,
+					"height": 650,
+					"fill": "#F3EFE6",
+					"stroke": "transparent",
+					"strokeWidth": 1
+				},
+				"HeaderBand": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 960,
+					"height": 118,
+					"fill": "#153A33",
+					"stroke": "transparent",
+					"strokeWidth": 1
+				},
+				"Eyebrow": {
+					"type": "text",
+					"left": 28,
+					"top": 16,
+					"width": 700,
+					"height": 18,
+					"text": "WILDLIFE RESCUE  /  SHIFT HANDOVER",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#D8C89C",
+					"fontWeight": "bold"
+				},
+				"HandoverTitle": {
+					"type": "text",
+					"left": 28,
+					"top": 40,
+					"width": 720,
+					"height": 38,
+					"text": "Care handover ribbon",
+					"fontFamily": "Avenir Next",
+					"fontSize": 26,
+					"stroke": "#FEFEFE",
+					"fontWeight": "bold"
+				},
+				"ShiftLabel": {
+					"type": "input",
+					"left": 28,
+					"top": 82,
+					"width": 720,
+					"height": 20,
+					"dataSource": "Form.shiftLabel",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#D7E2DB",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"fontWeight": "normal",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"GeneratedAt": {
+					"type": "input",
+					"left": 672,
+					"top": 82,
+					"width": 232,
+					"height": 20,
+					"dataSource": "Form.generatedAt",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#D7E2DB",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"textAlign": "right"
+				},
+				"CloseHandover": {
+					"type": "button",
+					"left": 808,
+					"top": 34,
+					"width": 124,
+					"height": 36,
+					"text": "Close",
+					"method": "ObjectMethods/CloseHandover.4dm",
+					"events": [
+						"onClick"
+					],
+					"style": "flat",
+					"fill": "#F3EFE6",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"fontWeight": "bold",
+					"textAlign": "center"
+				},
+				"RibbonCard0": {
+					"type": "rectangle",
+					"left": 28,
+					"top": 136,
+					"width": 212,
+					"height": 76,
+					"fill": "#FBF8F1",
+					"stroke": "#DED7CA",
+					"strokeWidth": 1,
+					"borderRadius": 12
+				},
+				"RibbonLabel0": {
+					"type": "text",
+					"left": 42,
+					"top": 148,
+					"width": 184,
+					"height": 18,
+					"text": "PLACES USED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#7A837F",
+					"fontWeight": "bold"
+				},
+				"RibbonValue0": {
+					"type": "input",
+					"left": 42,
+					"top": 170,
+					"width": 184,
+					"height": 32,
+					"dataSource": "Form.usedPlaces",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"RibbonCard1": {
+					"type": "rectangle",
+					"left": 252,
+					"top": 136,
+					"width": 212,
+					"height": 76,
+					"fill": "#FBF8F1",
+					"stroke": "#DED7CA",
+					"strokeWidth": 1,
+					"borderRadius": 12
+				},
+				"RibbonLabel1": {
+					"type": "text",
+					"left": 266,
+					"top": 148,
+					"width": 184,
+					"height": 18,
+					"text": "PLACES OPEN",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#7A837F",
+					"fontWeight": "bold"
+				},
+				"RibbonValue1": {
+					"type": "input",
+					"left": 266,
+					"top": 170,
+					"width": 184,
+					"height": 32,
+					"dataSource": "Form.freePlaces",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"RibbonCard2": {
+					"type": "rectangle",
+					"left": 476,
+					"top": 136,
+					"width": 212,
+					"height": 76,
+					"fill": "#FBF8F1",
+					"stroke": "#DED7CA",
+					"strokeWidth": 1,
+					"borderRadius": 12
+				},
+				"RibbonLabel2": {
+					"type": "text",
+					"left": 490,
+					"top": 148,
+					"width": 184,
+					"height": 18,
+					"text": "TASKS REMAINING",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#7A837F",
+					"fontWeight": "bold"
+				},
+				"RibbonValue2": {
+					"type": "input",
+					"left": 490,
+					"top": 170,
+					"width": 184,
+					"height": 32,
+					"dataSource": "Form.remainingCount",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"RibbonCard3": {
+					"type": "rectangle",
+					"left": 700,
+					"top": 136,
+					"width": 212,
+					"height": 76,
+					"fill": "#FBF8F1",
+					"stroke": "#DED7CA",
+					"strokeWidth": 1,
+					"borderRadius": 12
+				},
+				"RibbonLabel3": {
+					"type": "text",
+					"left": 714,
+					"top": 148,
+					"width": 184,
+					"height": 18,
+					"text": "TASKS DONE",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#7A837F",
+					"fontWeight": "bold"
+				},
+				"RibbonValue3": {
+					"type": "input",
+					"left": 714,
+					"top": 170,
+					"width": 184,
+					"height": 32,
+					"dataSource": "Form.finishedCount",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#173B34",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"Headline": {
+					"type": "input",
+					"left": 28,
+					"top": 224,
+					"width": 902,
+					"height": 26,
+					"dataSource": "Form.headline",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#254D41",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"fontWeight": "bold",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0
+				},
+				"OccupancyHeading": {
+					"type": "text",
+					"left": 28,
+					"top": 258,
+					"width": 440,
+					"height": 22,
+					"text": "CURRENT OCCUPANCY",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"OccupancyList": {
+					"type": "listbox",
+					"listboxType": "collection",
+					"left": 28,
+					"top": 284,
+					"width": 440,
+					"height": 142,
+					"dataSource": "Form.occupancy",
+					"selectionMode": "none",
+					"rowHeight": "32px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"alternateFill": "#F1EEE6",
+					"fill": "#FBF8F1",
+					"stroke": "#D8D0C1",
+					"strokeWidth": 1,
+					"events": [],
+					"columns": [
+						{
+							"name": "occCode",
+							"dataSource": "This.code",
+							"width": 138,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "occHdrCode",
+								"text": "Enclosure"
+							},
+							"footer": {
+								"name": "occFtrCode",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "occGroup",
+							"dataSource": "This.group",
+							"width": 96,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "occHdrGroup",
+								"text": "Group"
+							},
+							"footer": {
+								"name": "occFtrGroup",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "occSpots",
+							"dataSource": "This.spots",
+							"width": 72,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "occHdrSpots",
+								"text": "Used"
+							},
+							"footer": {
+								"name": "occFtrSpots",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "occState",
+							"dataSource": "This.state",
+							"width": 100,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "occHdrState",
+								"text": "Status"
+							},
+							"footer": {
+								"name": "occFtrState",
+								"truncateMode": "none"
+							}
+						}
+					]
+				},
+				"RemainingHeading": {
+					"type": "text",
+					"left": 488,
+					"top": 258,
+					"width": 444,
+					"height": 22,
+					"text": "REMAINING CARE TASKS",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"RemainingList": {
+					"type": "listbox",
+					"listboxType": "collection",
+					"left": 488,
+					"top": 284,
+					"width": 444,
+					"height": 142,
+					"dataSource": "Form.remaining",
+					"selectionMode": "none",
+					"rowHeight": "32px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"alternateFill": "#F1EEE6",
+					"fill": "#FBF8F1",
+					"stroke": "#D8D0C1",
+					"strokeWidth": 1,
+					"events": [],
+					"columns": [
+						{
+							"name": "remTitle",
+							"dataSource": "This.title",
+							"width": 196,
+							"minWidth": 140,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "remHdrTitle",
+								"text": "Task"
+							},
+							"footer": {
+								"name": "remFtrTitle",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "remAnimal",
+							"dataSource": "This.animal",
+							"width": 80,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "remHdrAnimal",
+								"text": "Animal"
+							},
+							"footer": {
+								"name": "remFtrAnimal",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "remTime",
+							"dataSource": "This.time",
+							"width": 52,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "remHdrTime",
+								"text": "Due"
+							},
+							"footer": {
+								"name": "remFtrTime",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "remPriority",
+							"dataSource": "This.priority",
+							"width": 80,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "remHdrPriority",
+								"text": "Priority"
+							},
+							"footer": {
+								"name": "remFtrPriority",
+								"truncateMode": "none"
+							}
+						}
+					]
+				},
+				"FinishedHeading": {
+					"type": "text",
+					"left": 28,
+					"top": 450,
+					"width": 440,
+					"height": 22,
+					"text": "COMPLETED TASKS",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#687A72",
+					"fontWeight": "bold"
+				},
+				"FinishedList": {
+					"type": "listbox",
+					"listboxType": "collection",
+					"left": 28,
+					"top": 476,
+					"width": 440,
+					"height": 112,
+					"dataSource": "Form.finished",
+					"selectionMode": "none",
+					"rowHeight": "32px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"alternateFill": "#F1EEE6",
+					"fill": "#FBF8F1",
+					"stroke": "#D8D0C1",
+					"strokeWidth": 1,
+					"events": [],
+					"columns": [
+						{
+							"name": "finTitle",
+							"dataSource": "This.title",
+							"width": 200,
+							"minWidth": 140,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "finHdrTitle",
+								"text": "Task"
+							},
+							"footer": {
+								"name": "finFtrTitle",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "finAnimal",
+							"dataSource": "This.animal",
+							"width": 86,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "finHdrAnimal",
+								"text": "Animal"
+							},
+							"footer": {
+								"name": "finFtrAnimal",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "finBy",
+							"dataSource": "This.by",
+							"width": 120,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "finHdrBy",
+								"text": "Completed by"
+							},
+							"footer": {
+								"name": "finFtrBy",
+								"truncateMode": "none"
+							}
+						}
+					]
+				},
+				"SafetyBox": {
+					"type": "rectangle",
+					"left": 488,
+					"top": 450,
+					"width": 444,
+					"height": 138,
+					"fill": "#E7EEDF",
+					"stroke": "#D3DECD",
+					"strokeWidth": 1,
+					"borderRadius": 12
+				},
+				"SafetyHeading": {
+					"type": "text",
+					"left": 504,
+					"top": 462,
+					"width": 400,
+					"height": 20,
+					"text": "SCOPE OF THIS HANDOVER",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#4F6D61",
+					"fontWeight": "bold"
+				},
+				"SafetyNote": {
+					"type": "input",
+					"left": 504,
+					"top": 486,
+					"width": 408,
+					"height": 84,
+					"dataSource": "Form.safetyNote",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"hideFocusRing": true,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#254D41",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"fontWeight": "normal",
+					"paddingLeft": 0,
+					"paddingRight": 0,
+					"paddingTop": 0,
+					"paddingBottom": 0,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"HandoverFooter": {
+					"type": "text",
+					"left": 28,
+					"top": 600,
+					"width": 902,
+					"height": 20,
+					"text": "Generated from the live care desk. Next carer: review occupancy and remaining tasks, then start the next shift.",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#77837E",
+					"fontWeight": "normal"
+				}
+			}
+		}
+	]
+}

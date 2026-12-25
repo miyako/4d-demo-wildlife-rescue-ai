@@ -1,0 +1,16 @@
+{
+  "menus": [
+    {
+      "name": "File",
+      "items": [
+        { "name": "Quit", "action": "m_Quit" }
+      ]
+    },
+    {
+      "name": "Help",
+      "items": [
+        { "name": "How to use this demo", "method": "OpenTutorial" }
+      ]
+    }
+  ]
+}
